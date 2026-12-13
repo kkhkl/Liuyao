@@ -175,7 +175,7 @@ body {
 
 <div class="info-area"><div class="text" id="infoText">点击「摇卦」开始 · 六次成卦</div></div>
 <div class="btn-group"><button class="btn btn-primary" id="btnShake">摇 卦</button><button class="btn btn-secondary" id="btnCopy" disabled>复制</button></div>
-<div class="footer"><div class="version">v1.0 六爻起卦 · 铜钱古法</div></div>
+<div class="footer"><div class="version">v1.1 六爻起卦 · 铜钱古法</div></div>
 </div>
 <div class="modal-overlay" id="modalOverlay"><div class="modal-box"><div class="modal-title">确 认 重 置</div><div class="modal-body">前卦将弃，<br>诚心再起？</div><div class="modal-btns"><button class="btn btn-secondary" id="modalCancel">取消</button><button class="btn btn-primary" id="modalConfirm">确定</button></div></div></div>
 <script>
@@ -335,6 +335,7 @@ const updateMoveHint = () => {
 	else moveHint.textContent = `动爻⚡：${dongPositions.join('、')}  ·  共 ${dongPositions.length} 爻动`;
 };
 
+// 断占提示：朱熹《易学启蒙·考变占》
 const getDuanHint = (benSymbol, bianData) => {
 	const moving = [], still = [];
 	state.yaoList.forEach((y, i) => (y.isDong ? moving : still).push(i));
